@@ -30,7 +30,6 @@
       users.users.rmrf.packages = with pkgs; [
         kubernetes-helm
         kubectl
-        terraform
         cilium-cli
         iptables
       ];

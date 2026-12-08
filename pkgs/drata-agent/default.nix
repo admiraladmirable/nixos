@@ -1,14 +1,14 @@
 { pkgs }:
 pkgs.stdenv.mkDerivation {
   pname = "drata-agent";
-  version = "3.9.0";
+  version = "3.9.1";
 
   # Import the proprietary installer once; keep it out of the repository.
   src = pkgs.requireFile {
     name = "Drata-Agent-linux.deb";
-    hash = "sha256-eNs+iHsUAkz1uxJ8zA84lSGlYsS6jKxYf+FaB2qiSiw=";
+    hash = "sha256-LNT26ZGr+YBXn1Sf2VlrO4gVH81kjZh1Xx6tEsucGo8=";
     message = ''
-      Download Drata Agent 3.9.0 for Linux (amd64), then run:
+      Download Drata Agent 3.9.1 for Linux (amd64), then run:
         nix-store --add-fixed sha256 /home/rmrf/Downloads/Drata-Agent-linux.deb
     '';
   };

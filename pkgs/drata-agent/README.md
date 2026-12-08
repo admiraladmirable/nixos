@@ -1,6 +1,6 @@
 # Drata Agent
 
-The work host installs Drata Agent 3.9.0 and starts it as a graphical-session user service. The proprietary amd64 installer is referenced by hash and is not committed.
+The work host installs Drata Agent 3.9.1 and starts it as a graphical-session user service. The proprietary amd64 installer is referenced by hash and is not committed.
 
 Import the matching installer once:
 
