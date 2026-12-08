@@ -168,13 +168,13 @@ in
   # kubernetes-helm = prev.callPackage ./kubernetes-helm/default.nix { };
 
   awscli2 = prev.callPackage ./awscli2/default.nix { awscli2 = prev.awscli2; };
-  k6-studio = prev.callPackage ./k6-studio/default.nix { pkgs = prev; };
+  k6-studio = prev.callPackage ./k6-studio/default.nix { pkgs = final; };
   lmstudio = prev.callPackage ./lmstudio/default.nix { };
   bb-app = prev.callPackage ./bb-app/default.nix { };
   umo = prev.callPackage ./umo/default.nix { };
   vcv-rack-custom = prev.callPackage ./vcv-rack/default.nix { };
   falcon-sensor = prev.callPackage ./falcon-sensor/default.nix { };
-  drata-agent = prev.callPackage ./drata-agent/default.nix { pkgs = prev; };
+  drata-agent = prev.callPackage ./drata-agent/default.nix { pkgs = final; };
   docker-sbx = prev.callPackage ./docker-sbx/default.nix { };
   # openshot-qt (3.5.1), libopenshot (0.7.0) and libopenshot-audio (0.6.0) are
   # now provided directly by nixpkgs at top level (previously under libsForQt5),

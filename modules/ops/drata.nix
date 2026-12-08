@@ -1,6 +1,10 @@
 { ... }:
 {
   flake.modules.nixos.drata = { pkgs, ... }: {
+    # Keep the manually added .deb (requireFile) reachable from the system
+    # closure so nix-collect-garbage doesn't delete it between rebuilds.
+    system.extraDependencies = [ pkgs.drata-agent.src ];
+
     home-manager.users.rmrf = {
       home.packages = [ pkgs.drata-agent ];
       xdg.mimeApps.defaultApplications."x-scheme-handler/auth-drata-agent" = [
